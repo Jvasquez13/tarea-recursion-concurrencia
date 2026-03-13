@@ -1,5 +1,7 @@
 # Merge Sort Recursivo y Concurrente en JavaScript
 
+##Video Explicativo: https://youtu.be/Zxqn7tzRTGw
+
 ## Descripción del proyecto
 Este proyecto implementa el algoritmo de ordenamiento Merge Sort utilizando recursión y concurrencia en JavaScript con Node.js.
 
